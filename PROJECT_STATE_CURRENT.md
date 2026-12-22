@@ -1,5 +1,11 @@
 # PROJECT_STATE_CURRENT
 
+## Platformonafhankelijke overdracht · 23 december 2026
+
+- GitHub is voortaan de gedeelde projectomgeving voor ChatGPT, Codex en Copilot. Lees [AGENTS.md](AGENTS.md), [PROJECT_MEMORY.md](PROJECT_MEMORY.md), [HANDOVER_FOR_COLLABORATORS.md](HANDOVER_FOR_COLLABORATORS.md) en het [Kruin-hervatcontract](https://github.com/kruin/projects/blob/main/OVERDRACHT.md#checkpoint-en-hervatcontract). Dit bestand blijft de enige inhoudelijke werkstand.
+- Gelezen bronstand op main: `18888764872f038f936b972b9621163c737e611f`; SOURCE_BUILD: `v3.1.0-rc.10-mobile-stays-mobile-20260911.69`. Deze overdracht wijzigt alleen documentatie, geen code, testmateriaal, gebruikersinstellingen, release of live productie. Geen nieuwe browser- of releaseproef uitgevoerd.
+- Vervolg: [UP-ONLY](research/UP_ONLY.md) toetsen met werkelijke GraphLite-coördinaten en onafhankelijk toegestane slots (abstracte rasterproeven zijn geen grammaticale acceptatie); overleg vóór wijziging van testmateriaal, behoud Graph en bestaande projecties. Volg bestaande releasechecks. Bij platformwissel eerst leesproef en een veilige checkpointproef volgens centrale procedure.
+
 ## Actuele aanvulling · bronstand .58
 
 - `data/testmateriaal.sqlite` en `local-mobile-test.js` gaan mee naar GitHub,

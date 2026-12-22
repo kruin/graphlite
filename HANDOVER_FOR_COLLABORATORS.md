@@ -9,11 +9,7 @@ blijven buiten de repository. De Pages-viewer leest voor publicatie uitsluitend
 de actieve `OK`-records uit `data/catalog.public.json`; de complete SQLite-DB
 blijft wel openbaar downloadbaar voor overdracht en lokaal beheer.
 
-Een nieuwe ChatGPT-chat erft geen gespreks- of accountgeheugen. Lees daarom
-eerst `PROJECT_MEMORY.md`, daarna `PROJECT_STATE_CURRENT.md`, dit document en
-de daarin aangewezen normatieve specificaties. De automatisch door GitHub
-gemaakte ZIP van branch `main` is de standaardoverdracht zodra alle lokale
-wijzigingen zijn gepusht.
+Een nieuwe ChatGPT-, Codex- of Copilot-sessie erft geen gespreks- of accountgeheugen. Lees [AGENTS.md](AGENTS.md), PROJECT_MEMORY.md, PROJECT_STATE_CURRENT.md, dit document en de aangewezen normatieve specificaties. De actuele GitHub-werkbranch of PR is de standaardoverdracht; een exacte commit-ZIP kan als lees-/testkopie dienen. Controleer de head, commit/push checkpoints met werkstand en verifieer de vervolgstand. Volg het [Kruin-hervatcontract](https://github.com/kruin/projects/blob/main/OVERDRACHT.md#checkpoint-en-hervatcontract).
 
 ## Actueel contract vanaf bronstand .36
 

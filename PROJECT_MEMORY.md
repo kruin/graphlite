@@ -5,17 +5,12 @@ gebruiker of nieuwe ChatGPT-chat krijgt geen persoonlijk ChatGPT-geheugen en
 geen eerdere gesprekken. De repository en haar documenten zijn daarom de
 enige gezaghebbende overdracht.
 
-## Begin hier in een nieuwe ChatGPT-chat
+## Begin hier op elk platform
 
-1. Download na de laatste push GitHubs ZIP van branch `main` en upload die als
-   één bestand.
-2. Laat eerst dit bestand en `SOURCE_BUILD.txt` lezen.
-3. Lees daarna `PROJECT_STATE_CURRENT.md`, `HANDOVER_FOR_COLLABORATORS.md`,
-   `projectie-master-spec.md` en de documentatie die daar per onderdeel wordt
-   aangewezen.
-4. Voer vóór en na wijzigingen `check_release.bat` uit.
-5. Overleg vóór toevoegen, wijzigen, verwijderen of verplaatsen van
-   testmateriaal.
+1. Open de bevoegde GitHub-repository op de actuele werkbranch vanuit ChatGPT, Codex of Copilot. Lees [AGENTS.md](AGENTS.md) en [Kruin START](https://github.com/kruin/projects/blob/main/START.md). Clone bij Git-toegang; een exacte commit-ZIP is een bruikbare lees-/testkopie, geen schrijfsynchronisatie.
+2. Lees dit bestand, `SOURCE_BUILD.txt`, `PROJECT_STATE_CURRENT.md`, `HANDOVER_FOR_COLLABORATORS.md`, `projectie-master-spec.md` en toepasselijke documentatie. Controleer branch, head en taak, geef status en volgende stap met links.
+3. Voer vóór en na wijzigingen `check_release.bat` uit (of de aantoonbaar equivalente controles); meld ontbrekende runtime expliciet. Overleg vooraf over testmateriaal.
+4. Werk de bestaande PROJECT_STATE_CURRENT bij elk betekenisvol checkpoint bij volgens het [hervatcontract](https://github.com/kruin/projects/blob/main/OVERDRACHT.md#checkpoint-en-hervatcontract). Commit en push bron en werkstand vóór overstap; verifieer GitHub-head. Geen AI- of chatgeheugen vereist.
 
 ## Wat de GitHub-ZIP overdraagt
 
