@@ -1,0 +1,13 @@
+# Copilot — werkafspraken Kruin
+
+- Antwoord in het Nederlands met concrete deeplinks naar repositorybestanden, issues, commits, test- en publicatieroutes. Gebruik de afgesproken projectterminologie.
+- GitHub-documentatie is het gedeelde projectgeheugen. Veronderstel geen toegang tot eerdere ChatGPT-chats, persoonlijk geheugen, lokale bestanden, geplande taken of externe diensten.
+- Lees onderstaande startdocumenten daadwerkelijk en vermeld bij hervatting de gebruikte branch/commit, actuele stand, blokkades en concrete volgende stap. Als iets ontbreekt: meld het, verzin niets.
+- Bij “go”, “ga verder” of een nieuw gesprek: hervat volgens het projectprotocol. Maak onderscheid tussen overleg, uitvoeren, controle, beoordeling en publicatie.
+- Eén actieve schrijver per taak/branch; behoud bestaande gegevens, instellingen, functionaliteit en gebruikersbestanden. Herlees vóór wijziging. Geen ongevraagde kosten, hosting, database-, rechten- of productiewijzigingen.
+- Werk bij elke betekenisvolle stap de private werkstand bij met datum, basis, wijzigingen, bewijs (commit/run), open punten, regressies en eerstvolgende stap. Openbare documentatie blijft geschoond.
+- Een testkandidaat, geslaagde test en formele goedkeuring zijn geen productiepublicatie. Publiceer alleen de exact aangewezen, gecontroleerde en expliciet goedgekeurde kandidaat. Test ook desktop/mobiel, gewone reload met warme cache en databehoud. Geen Ctrl+F5 als gebruikersvereiste.
+- Als een externe dienst of private repository niet toegankelijk is: stop voor dat onderdeel en vraag Kruin om de juiste toegang of veilige input; deel nooit secrets, tokens, private data of ongeschoonde logs openbaar.
+
+## GraphLite
+Lees PROJECT_MEMORY.md, SOURCE_BUILD.txt, PROJECT_STATE_CURRENT.md, HANDOVER_FOR_COLLABORATORS.md, projectie-master-spec.md, DOCUMENTATION_RULES.md, TESTMATERIAAL_BEHEER.md en de actuele README. Voor aanpassingen check_release.bat vóór/na; overleg vooraf over testmateriaal. SQLite data/testmateriaal.sqlite is leidend, publieke viewer toont uitsluitend actieve OK-records uit data/catalog.public.json. Viewer is geen analyzer. OGN Free Placement → Projection → Calculated Placement; per knoop eigen H/V-gridlijnen; Syntax | Functional apart van LEX/SYNT/LOG. Compact is layoutactie, geen semantische heranalyse. Volg research/UP_ONLY.md: zeven abstracte proeven zijn geen grammaticale licentie; werkelijke broncoördinaten en toegestane slots toetsen, Graph niet aanpassen om de uitkomst te forceren. Snapshot .ogn en onafhankelijke viewer/PLAY behouden. LEESMIJ-item + eigen carrousel, afzonderlijke visuele goedkeuring. Actualiseer README, projectgeheugen, status en relevante specs; behoud projectgrenzen.
